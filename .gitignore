@@ -1,0 +1,17 @@
+/.gradle/
+/build/
+/dist/
+/run/
+/out/
+/.idea/
+/.vscode/
+/.lucky-tools/*
+!/.lucky-tools/verify.py
+__pycache__/
+*.iml
+*.class
+*.log
+*.jar
+!/gradle/wrapper/gradle-wrapper.jar
+.env
+.env.*
